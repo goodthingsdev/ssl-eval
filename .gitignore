@@ -1,0 +1,19 @@
+# Audit results (may contain sensitive domain info)
+ssl-audit-results/
+
+# Subdomain lists (site-specific)
+subdomains-*.txt
+
+# macOS
+.DS_Store
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
